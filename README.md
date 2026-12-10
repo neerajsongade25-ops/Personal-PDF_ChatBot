@@ -72,8 +72,7 @@ User Question + Chat History
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+https://github.com/neerajsongade25-ops/Personal-PDF_ChatBot.git
 ```
 
 ### 2. Create and activate a virtual environment
